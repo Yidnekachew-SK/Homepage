@@ -1,17 +1,30 @@
 *{
-	border: 1px solid red;
+	borders: 1px solid red;
 }
 
 header {
 	padding: 8px 12px;
 }
 
-header div {
-	padding: 5px 15px;
+.slanted-shape {
+	height: 470px;
+	clip-path: polygon(0 0, 100% 0, 100% 50%, 0 100%);
+	background-color: rgb(31, 150, 224);
+}
+
+.header-photo {
+	padding: 25px 25px;
+	position: relative;
+	margin-top: -470px;
+}
+
+.header-photo img,
+.header-photo, p {
+	position: relative;
 }
 
 .header-image {
-	height: 400px;
+	height: 500px;
 	max-width: 100%;
 	margin-bottom: 0;
 }
@@ -48,8 +61,143 @@ header div {
 
 main {
 	padding: 8px 12px;
+	margin: 35px 0;
 }
 
 .main-header {
 	text-align: center;
+	font-size: 45px;
+}
+
+.projects-container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 25px 15px;
+}
+
+.project {
+	height: 500px;
+	margin: 25px 0;
+	box-shadow: 1px 1px 4px black;
+}
+
+.project-display {
+	padding: 15px;
+	height: 250px;
+	margin-bottom: 15px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.project-display p {
+	margin: 0;
+	font-size: 45px;
+	color: white;
+	text-align: center;
+}
+
+.project-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+}
+
+.project-name {
+	font-size: 30px;
+	margin: 0;
+}
+
+.icon {
+	width: 30px;
+	height: 30px;
+	margin: 0 10px;
+}
+
+.project-description {
+	font-size: 25px;
+	color: gray;
+	padding: 0 15px;
+}
+
+.project1 {
+	background-color: 	#7f7fe6;
+}
+
+.project2 {
+	background-color: #e69500;
+}
+
+.project3 {
+	background-color: #248f3f;
+}
+
+.project4 {
+	background-color: #fa6b9b;
+}
+
+.project5 {
+	background-color: rgb(31, 150, 224);
+}
+
+.project6 {
+	background-color: #248f3f;
+}
+
+footer {
+	background-color: #1c87ca;
+	color: white;
+	font-size: 22px;
+}
+
+.footer-info {
+	padding: 15px;
+}
+
+.footer-header {
+	font-size: 40px;
+	text-align: center;
+}
+
+.footer-header + p {
+	font-size: 25px;
+}
+
+.email-info,
+.phone-info {
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 15px;
+	margin: 0;
+	margin-bottom: 10px;
+}
+
+.email-info p,
+.phone-info p {
+	margin: 0;
+}
+
+.info-icon {
+	width: 30px;
+	height: 25px;
+}
+
+.footer-icons {
+	padding: 5px;
+	margin: 25px 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 25px;
+}
+
+.footer-icons img {
+	width: 45px;
+	height: 45px;
+}
+
+.footer-image {
+	height: 600px;
+	width: 100%;
 }
