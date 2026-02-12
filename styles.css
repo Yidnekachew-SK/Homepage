@@ -1,3 +1,55 @@
 *{
 	border: 1px solid red;
 }
+
+header {
+	padding: 8px 12px;
+}
+
+header div {
+	padding: 5px 15px;
+}
+
+.header-image {
+	height: 400px;
+	max-width: 100%;
+	margin-bottom: 0;
+}
+
+.name {
+	font-size: 35px;
+	text-align: center;
+	margin: 0;
+	color: white;
+	transform: translateY(-100%);
+}
+
+.intro-header {
+	text-align: center;
+	font-size: 45px;
+	margin: 15px 0;
+}
+
+.introduction {
+	font-size: 30px;
+	color: gray;
+}
+
+.intro-icons {
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+}
+
+.intro-icons img {
+	width: 30px;
+	height: 30px;
+}
+
+main {
+	padding: 8px 12px;
+}
+
+.main-header {
+	text-align: center;
+}
