@@ -203,7 +203,7 @@ footer {
 	width: 100%;
 }
 
-@media (min-width: 1200px) {
+@media (min-width: 1000px) {
 	.slanted-shape {
 		height: 580px;
 		clip-path: polygon(0 0, 100% 0, 100% 50%, 0 100%);
@@ -284,6 +284,73 @@ footer {
 	}
 
 	.footer-image {
+		max-height: 500px;
+	}
+}
+
+@media (760px < width < 1000px) {
+	.slanted-shape {
+		height: 550px;
+		position: relative; 
+		z-index: -1;
+	}
+
+	.header-container {
+		padding: 20px;
+		margin-top: -550px;
+		display: flex;
+		align-items: center;
+	}
+
+	.header-photo {
+		flex: 0 0 300px;
+		width: 300px;
+		margin-top: 0;
+		padding: 0;
+	}
+
+	.header-image {
+		width: 100%;
+	}
+
+	.name {
+		font-size: 25px;
+		transform:;
+	}
+
+	.about-me-section {
+		padding: 10px;
+		background-color: white;
+		box-shadow: 1px 1px 5px gray;
+	}
+
+	.introduction {
+		font-size: 25px;
+	}
+
+	.intro-icons {
+		display: none;
+	}
+
+	.main-header {
+		text-align: left;
+		margin-bottom: 0;
+	}
+
+	footer {
+		margin-top: 100px;
+		padding: 45px 50px;
+		display: flex;
+		justify-content: center;
+		gap: 30px;
+	}
+
+	.footer-icons {
+		justify-content: flex-start;
+	}
+
+	.footer-image {
+		max-width: 280px;
 		max-height: 500px;
 	}
 }
