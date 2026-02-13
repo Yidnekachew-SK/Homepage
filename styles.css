@@ -157,6 +157,7 @@ footer {
 .footer-header {
 	font-size: 40px;
 	text-align: center;
+	margin-top: 0;
 }
 
 .footer-header + p {
@@ -189,7 +190,7 @@ footer {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	gap: 25px;
+	gap: 30px;
 }
 
 .footer-icons img {
@@ -200,4 +201,89 @@ footer {
 .footer-image {
 	height: 600px;
 	width: 100%;
+}
+
+@media (min-width: 1200px) {
+	.slanted-shape {
+		height: 580px;
+		clip-path: polygon(0 0, 100% 0, 100% 50%, 0 100%);
+		background-color: rgb(31, 150, 224);
+		position: relative; 
+		z-index: -1;
+	}
+
+	.header-container {
+		display: flex;
+		align-items: center;
+		padding: 40px 70px;
+		margin-top: -580px;
+	}
+
+	.header-photo {
+		flex: 0 0 400px;
+		width: 400px;
+		height: 500px;
+		margin: 0;
+		padding: 0;
+		box-shadow: 1px 1px 4px black;
+	}
+
+	.header-photo img {
+		width: 100%;
+		height: 100%;
+	}
+
+	.about-me-section {
+		flex: 1;
+		background-color: white;
+		padding: 20px 15px;
+		box-shadow: 1px 1px 4px gray;
+	}
+
+	.intro-header,
+	.main-header {
+		text-align: left;
+	}
+
+	.intro-icons {
+		justify-content: flex-end;
+		gap: 20px;
+		padding: 5px;
+	}
+
+	.projects-container {
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	}
+
+	.project-info {
+		padding: 0 20px;
+	}
+
+	.project-header {
+		justify-content: space-between;
+	}
+
+	.project-description {
+		padding: 0;
+		font-size: 22px;
+	}
+
+	footer {
+		padding: 45px 50px;
+		display: flex;
+		justify-content: center;
+		gap: 40px;
+	}
+
+	.footer-header {
+		text-align: left;
+	}
+
+	.footer-icons {
+		justify-content: flex-start;
+	}
+
+	.footer-image {
+		max-height: 500px;
+	}
 }
